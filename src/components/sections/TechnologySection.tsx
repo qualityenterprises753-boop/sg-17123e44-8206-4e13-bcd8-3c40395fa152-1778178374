@@ -17,22 +17,26 @@ const TechnologySection = () => {
     {
       icon: Leaf,
       title: "Eco-Friendly Materials",
-      description: "Sustainable and recyclable materials minimize environmental impact while ensuring long-lasting durability."
+      description: "Sustainable and recyclable materials minimize environmental impact while ensuring long-lasting durability.",
+      image: "/eco-friendly-materials.png"
     },
     {
       icon: Zap,
       title: "Quick Assembly",
-      description: "Modular design allows for rapid on-site assembly, reducing construction time by 60% compared to traditional methods."
+      description: "Modular design allows for rapid on-site assembly, reducing construction time by 60% compared to traditional methods.",
+      image: "/quick-assembly.png"
     },
     {
       icon: Home,
       title: "Customizable Designs",
-      description: "Flexible floor plans and exterior finishes allow complete customization to match your vision and lifestyle."
+      description: "Flexible floor plans and exterior finishes allow complete customization to match your vision and lifestyle.",
+      image: "/customizable-designs.png"
     },
     {
       icon: Clock,
       title: "Low Maintenance",
-      description: "Weather-resistant materials and quality finishes ensure minimal maintenance requirements for decades."
+      description: "Weather-resistant materials and quality finishes ensure minimal maintenance requirements for decades.",
+      image: "/low-maintenance.png"
     }
   ];
 
