@@ -13,7 +13,7 @@ position: 1
 ---
 
 ## Notes
-Update the construction process area in the homepage technology section. Change the heading to "Our 4-Step Construction Process", rename the process steps based on the user's wording, and add relevant icons for framing, wall framing, and roofing. The roofing icon should use an orange accent. Match the supporting intro line, step descriptions, and section styling to the user's provided reference image with a dark background and orange accents.
+Update the construction process area in the homepage technology section. Change the heading to "Our 4-Step Construction Process", rename the process steps based on the user's wording, and add relevant icons for framing, wall framing, and roofing. The roofing icon should use an orange accent. Match the supporting intro line, step descriptions, and section styling to the user's provided reference image with a dark background and orange accents. Extend the Design step with the user's longer prefab structure design paragraph and add the uploaded supporting image.
 
 ## Checklist
 - [x] Change the process heading to "Our 4-Step Construction Process"
@@ -28,9 +28,12 @@ Update the construction process area in the homepage technology section. Change 
 - [x] Add the reference intro sentence below the 4-step process heading
 - [x] Replace each process step description with the new reference copy for Design, Framing Process, Wall Process, and Roofing Process
 - [x] Update the construction process section to use a dark background with orange accent styling
+- [x] Replace the short Design step sentence with the longer prefab structure design paragraph
+- [x] Add the uploaded image inside the Design step content area
 
 ## Acceptance
 The technology section shows the heading "Our 4-Step Construction Process".
 The second, third, and fourth steps read Framing Process, Wall Process, and Roofing Process with visible icons.
 The roofing step uses an orange roof icon.
 The process intro line, step descriptions, and dark/orange styling match the user's provided reference content.
+The Design step shows the uploaded image and the user's longer prefab structure design paragraph.

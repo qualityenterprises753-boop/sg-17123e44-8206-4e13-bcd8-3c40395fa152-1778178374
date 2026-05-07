@@ -60,8 +60,9 @@ const processSteps = [
   {
     step: "01",
     title: "Design",
-    desc: "Smart space planning with customized floor layouts designed for your lifestyle and requirements.",
+    desc: "Our prefab structure design process begins with understanding your vision, space requirements, and budget. We first create detailed 2D plans and structural layouts to ensure perfect space utilization and strong engineering. Our expert team then develops a modern prefab design focused on durability, functionality, and aesthetics. Using high-quality materials and advanced fabrication techniques, every structure is carefully planned for faster installation, cost efficiency, and long-lasting performance. From concept and design to manufacturing and final installation, we deliver smart, sustainable, and customized prefab solutions for homes, offices, resorts, farmhouses, and commercial spaces.",
     icon: DraftingCompass,
+    image: "/prefab-structure-design-process.png",
   },
   {
     step: "02",
@@ -105,16 +106,14 @@ const TechnologySection = () => {
               key={tech.title}
               className="group rounded-2xl border border-border bg-card p-8 transition-all duration-300 hover:border-primary/50"
             >
-              {tech.image && (
-                <div className="mb-6 overflow-hidden rounded-xl border border-border/60">
-                  <img
-                    src={tech.image}
-                    alt={tech.title}
-                    className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                    loading="lazy"
-                  />
-                </div>
-              )}
+              <div className="mb-6 overflow-hidden rounded-xl border border-border/60">
+                <img
+                  src={tech.image}
+                  alt={tech.title}
+                  className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  loading="lazy"
+                />
+              </div>
               <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10 transition-colors group-hover:bg-primary/20">
                 <tech.icon className="h-7 w-7 text-primary" />
               </div>
@@ -176,9 +175,19 @@ const TechnologySection = () => {
                     <h4 className="font-display text-3xl font-bold text-white">
                       {item.title}
                     </h4>
-                    <p className="mt-3 max-w-2xl text-lg leading-relaxed text-white/80">
+                    <p className="mt-3 max-w-4xl text-lg leading-relaxed text-white/80">
                       {item.desc}
                     </p>
+                    {item.image && (
+                      <div className="mt-6 overflow-hidden rounded-2xl border border-orange-500/20 bg-white/[0.03] p-2">
+                        <img
+                          src={item.image}
+                          alt={`${item.title} process`}
+                          className="w-full rounded-xl object-contain"
+                          loading="lazy"
+                        />
+                      </div>
+                    )}
                   </div>
                 </div>
               </div>
