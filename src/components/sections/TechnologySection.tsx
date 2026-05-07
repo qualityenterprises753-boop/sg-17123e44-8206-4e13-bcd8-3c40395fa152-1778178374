@@ -74,8 +74,9 @@ const processSteps = [
   {
     step: "03",
     title: "Wall Process",
-    desc: "Factory-built wall panels for strength, insulation, and durability, prepared for quick on-site installation.",
+    desc: "After the steel frame is completed, a high-quality cement fiber board is fixed to one side of the wall structure. The wall cavity is then filled with premium Rockwool insulation, which helps maintain a comfortable indoor temperature by keeping the house cool in summer and warm in winter, while also providing excellent sound insulation. Once the insulation process is completed, cement fiber boards are installed on the other side of the frame to create a strong, durable, and long-lasting wall system. For the exterior finish, we use stylish cement fiber cladding that gives the homes a modern and luxurious appearance while adding extra weather protection. For interior walls, we offer elegant Pinewood or PVC panel finishes that enhance the beauty of the interiors and provide a clean, premium look. After all finishing work is completed, the wall structure is fully prepared and ready for the next stage of construction.",
     icon: PanelsTopLeft,
+    image: "/prefab-wall-process.png",
   },
   {
     step: "04",
