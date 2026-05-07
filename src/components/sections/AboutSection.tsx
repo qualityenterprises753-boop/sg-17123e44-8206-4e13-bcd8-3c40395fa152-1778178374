@@ -110,7 +110,7 @@ const AboutSection = () => {
 
               <div className="rounded-2xl border bg-gradient-to-br from-card via-muted to-background p-5">
                 <p className="text-foreground/90 leading-relaxed">
-                  Our prefab homes are built using high-quality materials and advanced construction techniques. They are rust-proof, fire-proof, weather-proof, and water-proof, and are equipped with premium-quality insulation for maximum comfort and durability. Our homes are designed to last up to 50 years with minimal maintenance.
+                  High-strength MS pipe frames provide superior structural strength and excellent resistance to earthquakes, termites, rust, and fire.
                 </p>
                 <p className="mt-4 text-foreground/90 leading-relaxed">
                   Thank you for considering QUALITY ENTERPRISES for your prefab home and cottage needs. We look forward to working with you and helping you create the home of your dreams.
