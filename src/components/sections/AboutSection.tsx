@@ -74,7 +74,13 @@ const AboutSection = () => {
                 <span className="text-primary">Quality and Value</span> ~ For the Long Term
               </h2>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                Welcome to QUALITY ENTERPRISES where we manufacture high-quality prefab homes, construction homes & handcrafted items for over 10 years. Everyone should have the opportunity to own a beautiful home, no matter where they live. That's why we have developed a range of prefab homes that can be easily assembled on any foundation, making it possible to have the home of your dreams in any location.
+                Welcome to QUALITY ENTERPRISES, where we have been crafting high-quality prefab homes, construction solutions, and handcrafted products for over 10 years.
+              </p>
+              <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
+                We believe everyone deserves the opportunity to own a beautiful and comfortable home, no matter where they live. That’s why we have developed a premium range of prefab homes designed for easy installation on any foundation, making it possible to bring your dream home to life in any location.
+              </p>
+              <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
+                With a focus on quality craftsmanship, modern design, durability, and customer satisfaction, QUALITY ENTERPRISES is committed to creating spaces that combine comfort, style, and functionality.
               </p>
             </div>
 
