@@ -1,6 +1,6 @@
 ---
 title: Construction process update
-status: in_progress
+status: done
 priority: medium
 type: feature
 tags:
@@ -13,7 +13,7 @@ position: 1
 ---
 
 ## Notes
-Update the construction process area in the homepage technology section. Change the heading to "Our 4-Step Construction Process", rename the process steps based on the user's wording, and add relevant icons for framing, wall framing, and roofing. The roofing icon should use an orange accent. Match the supporting intro line and the step descriptions to the user's provided reference image.
+Update the construction process area in the homepage technology section. Change the heading to "Our 4-Step Construction Process", rename the process steps based on the user's wording, and add relevant icons for framing, wall framing, and roofing. The roofing icon should use an orange accent. Match the supporting intro line, step descriptions, and section styling to the user's provided reference image with a dark background and orange accents.
 
 ## Checklist
 - [x] Change the process heading to "Our 4-Step Construction Process"
@@ -25,11 +25,12 @@ Update the construction process area in the homepage technology section. Change 
 - [x] Add a wall framing icon for step 3
 - [x] Add a roofing icon with orange color for step 4
 - [x] Restyle the process cards so the icons and step numbers read clearly
-- [ ] Add the reference intro sentence below the 4-step process heading
-- [ ] Replace each process step description with the new reference copy for Design, Framing Process, Wall Process, and Roofing Process
+- [x] Add the reference intro sentence below the 4-step process heading
+- [x] Replace each process step description with the new reference copy for Design, Framing Process, Wall Process, and Roofing Process
+- [x] Update the construction process section to use a dark background with orange accent styling
 
 ## Acceptance
 The technology section shows the heading "Our 4-Step Construction Process".
 The second, third, and fourth steps read Framing Process, Wall Process, and Roofing Process with visible icons.
 The roofing step uses an orange roof icon.
-The process intro line and all four step descriptions match the user's provided reference content.
+The process intro line, step descriptions, and dark/orange styling match the user's provided reference content.

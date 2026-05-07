@@ -60,34 +60,26 @@ const processSteps = [
   {
     step: "01",
     title: "Design",
-    desc: "Custom floor plans tailored to your needs",
+    desc: "Smart space planning with customized floor layouts designed for your lifestyle and requirements.",
     icon: DraftingCompass,
-    iconClassName: "text-primary",
-    iconWrapClassName: "bg-primary/10",
   },
   {
     step: "02",
     title: "Framing Process",
-    desc: "Structural framing is prepared with precision for lasting strength",
+    desc: "Precision framing of walls, floors, and roofs in a controlled factory environment using high-quality materials and advanced systems.",
     icon: Frame,
-    iconClassName: "text-primary",
-    iconWrapClassName: "bg-primary/10",
   },
   {
     step: "03",
     title: "Wall Process",
-    desc: "Wall sections are aligned and readied for efficient installation",
+    desc: "Factory-built wall panels for strength, insulation, and durability, prepared for quick on-site installation.",
     icon: PanelsTopLeft,
-    iconClassName: "text-primary",
-    iconWrapClassName: "bg-primary/10",
   },
   {
     step: "04",
     title: "Roofing Process",
-    desc: "Roof structure is completed to secure the home from the elements",
+    desc: "Precision roofing system installation ensuring weather protection, durability, and a perfect finish.",
     icon: House,
-    iconClassName: "text-orange-500",
-    iconWrapClassName: "bg-orange-500/10",
   },
 ];
 
@@ -136,32 +128,59 @@ const TechnologySection = () => {
           ))}
         </div>
 
-        <div className="mt-24">
-          <h3 className="mb-12 text-center font-display text-2xl font-bold text-foreground md:text-3xl">
-            Our 4-Step Construction Process
-          </h3>
-          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
-            {processSteps.map((item) => (
+        <div className="mt-24 overflow-hidden rounded-[32px] bg-[#050505] px-6 py-14 shadow-[0_24px_80px_rgba(0,0,0,0.38)] md:px-10 lg:px-14">
+          <div className="mx-auto max-w-4xl text-center">
+            <h3 className="font-display text-3xl font-bold text-white md:text-5xl">
+              Our <span className="text-orange-500">4-Step</span> Construction
+              Process
+            </h3>
+            <div className="mx-auto mt-6 flex max-w-xs items-center justify-center gap-4 text-orange-500">
+              <div className="h-px flex-1 bg-orange-500/60" />
+              <div className="flex h-10 w-10 items-center justify-center rounded-full border border-orange-500/50 bg-orange-500/10">
+                <House className="h-5 w-5" />
+              </div>
+              <div className="h-px flex-1 bg-orange-500/60" />
+            </div>
+            <p className="mx-auto mt-8 max-w-3xl text-lg leading-relaxed text-white/80 md:text-[1.35rem]">
+              A streamlined prefab construction journey that ensures superior
+              quality, faster delivery, and precision at every stage.
+            </p>
+          </div>
+
+          <div className="mt-14">
+            {processSteps.map((item, index) => (
               <div
                 key={item.step}
-                className="rounded-2xl border border-border/70 bg-card px-6 py-8 text-center shadow-sm"
+                className={`grid gap-6 py-8 md:grid-cols-[150px_1fr] md:gap-10 ${
+                  index !== processSteps.length - 1
+                    ? "border-b border-white/10"
+                    : ""
+                }`}
               >
-                <div className="mb-5 flex items-center justify-center gap-3">
-                  <div className="text-sm font-semibold tracking-[0.24em] text-muted-foreground">
-                    {item.step}
-                  </div>
-                  <div
-                    className={`flex h-12 w-12 items-center justify-center rounded-full ${item.iconWrapClassName}`}
-                  >
-                    <item.icon className={`h-6 w-6 ${item.iconClassName}`} />
+                <div className="flex justify-center md:justify-start">
+                  <div className="flex flex-col items-center">
+                    <div className="flex h-28 w-28 items-center justify-center rounded-full border-4 border-orange-300/30 bg-orange-500 text-4xl font-bold text-black shadow-[0_0_35px_rgba(249,115,22,0.45)]">
+                      {item.step}
+                    </div>
+                    {index !== processSteps.length - 1 && (
+                      <div className="mt-3 hidden h-16 w-px bg-gradient-to-b from-orange-300 via-orange-400 to-orange-600 md:block" />
+                    )}
                   </div>
                 </div>
-                <h4 className="mb-2 font-display font-bold text-foreground">
-                  {item.title}
-                </h4>
-                <p className="text-sm leading-relaxed text-muted-foreground">
-                  {item.desc}
-                </p>
+
+                <div className="grid gap-5 md:grid-cols-[110px_1fr] md:items-start">
+                  <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-[28px] border border-orange-500/20 bg-orange-500/5 text-orange-500 md:mx-0">
+                    <item.icon className="h-14 w-14 stroke-[1.6]" />
+                  </div>
+                  <div className="text-center md:text-left">
+                    <h4 className="font-display text-3xl font-bold text-white">
+                      {item.title}
+                    </h4>
+                    <p className="mt-3 max-w-2xl text-lg leading-relaxed text-white/80">
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
               </div>
             ))}
           </div>
