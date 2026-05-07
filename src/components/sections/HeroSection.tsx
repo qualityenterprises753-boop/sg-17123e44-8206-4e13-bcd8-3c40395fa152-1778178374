@@ -74,7 +74,7 @@ const HeroSection = () => {
               </div>
               <div className="absolute inset-0 rounded-lg overflow-hidden opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                 <img 
-                  src="/experience-exterior.png" 
+                  src="/experience-interior.png" 
                   alt="Quality Craftsmanship - 10+ Years of Excellence"
                   className="w-full h-full object-cover"
                 />
