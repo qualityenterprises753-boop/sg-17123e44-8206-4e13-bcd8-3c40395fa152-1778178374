@@ -1,5 +1,4 @@
 import { CheckCircle2, Building, Leaf, Shield } from "lucide-react";
-import prefabHomeExterior2 from "@/assets/prefab-home-exterior-2.png";
 
 const AboutSection = () => {
   const features = [
@@ -53,8 +52,8 @@ const AboutSection = () => {
           <div className="relative">
             <div className="relative rounded-3xl overflow-hidden shadow-xl">
               <img
-                src={prefabHomeExterior2}
-                alt="Prefabricated home exterior by Quality Enterprises"
+                src="/about-experience-interior.png"
+                alt="Prefabricated home interior by Quality Enterprises"
                 className="w-full h-auto object-contain"
                 loading="lazy"
               />
