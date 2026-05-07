@@ -1,4 +1,5 @@
 import { CheckCircle2, Building, Leaf, Shield } from "lucide-react";
+import prefabHomeExterior2 from "@/assets/prefab-home-exterior-2.png";
 
 const AboutSection = () => {
   const features = [
@@ -47,7 +48,26 @@ const AboutSection = () => {
   return (
     <section id="about" className="pt-0 pb-20 bg-muted/30">
       <div className="container mx-auto px-4">
-        <div className="mx-auto max-w-5xl">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          {/* Image */}
+          <div className="relative">
+            <div className="relative rounded-3xl overflow-hidden shadow-xl">
+              <img
+                src={prefabHomeExterior2}
+                alt="Prefabricated home exterior by Quality Enterprises"
+                className="w-full h-auto object-contain"
+                loading="lazy"
+              />
+            </div>
+            
+            {/* Experience badge */}
+            <div className="absolute -bottom-8 -right-8 bg-secondary text-secondary-foreground p-6 rounded-2xl shadow-xl">
+              <p className="text-4xl font-display font-bold">10+</p>
+              <p className="text-sm">Years of Excellence</p>
+            </div>
+          </div>
+
+          {/* Content */}
           <div className="space-y-8">
             <div>
               <p className="text-secondary font-semibold mb-2">About Us</p>
@@ -59,13 +79,7 @@ const AboutSection = () => {
               </p>
             </div>
 
-            <div className="rounded-3xl border border-border/60 bg-card px-6 py-8 text-center shadow-sm">
-              <p className="text-4xl font-display font-bold text-secondary">10+</p>
-              <p className="mt-2 text-sm uppercase tracking-[0.24em] text-muted-foreground">
-                Years of Excellence
-              </p>
-            </div>
-
+            {/* Features grid */}
             <div className="grid sm:grid-cols-3 gap-6">
               {features.map((feature) => (
                 <div key={feature.title} className="text-center p-4">
@@ -78,6 +92,7 @@ const AboutSection = () => {
               ))}
             </div>
 
+            {/* Checkpoints */}
             <div className="space-y-5">
               <div className="grid sm:grid-cols-2 gap-3">
                 {checkpoints.map((point) => (

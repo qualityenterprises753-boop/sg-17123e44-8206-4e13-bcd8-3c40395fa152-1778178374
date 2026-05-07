@@ -59,11 +59,11 @@ const HeroSection = () => {
 
           {/* Stats Grid */}
           <div className="grid grid-cols-3 gap-6 md:gap-12 max-w-3xl mx-auto">
-            <div className="text-center space-y-2 md:border-r md:border-border">
+            <div className="text-center space-y-2">
               <p className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary">200+</p>
               <p className="text-sm md:text-base text-muted-foreground">Homes Built</p>
             </div>
-            <div className="text-center space-y-2 md:border-r md:border-border">
+            <div className="text-center space-y-2">
               <p className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary">1000+</p>
               <p className="text-sm md:text-base text-muted-foreground">Happy Clients</p>
             </div>
