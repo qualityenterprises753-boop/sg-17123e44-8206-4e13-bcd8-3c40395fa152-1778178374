@@ -2,6 +2,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppPopup from "@/components/WhatsAppPopup";
 import HeroSection from "@/components/sections/HeroSection";
+import FeaturesSection from "@/components/sections/FeaturesSection";
 import AboutSection from "@/components/sections/AboutSection";
 import TechnologySection from "@/components/sections/TechnologySection";
 import ProductsSection from "@/components/sections/ProductsSection";
@@ -16,6 +17,8 @@ const Index = () => {
         <section id="home">
           <HeroSection />
         </section>
+        
+        <FeaturesSection />
         
         <section id="about">
           <AboutSection />
