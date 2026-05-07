@@ -175,9 +175,6 @@ const TechnologySection = () => {
                     <h4 className="font-display text-3xl font-bold text-white">
                       {item.title}
                     </h4>
-                    <p className="mt-3 max-w-4xl text-lg leading-relaxed text-white/80">
-                      {item.desc}
-                    </p>
                     {item.image && (
                       <div className="mt-6 overflow-hidden rounded-2xl border border-orange-500/20 bg-white/[0.03] p-2">
                         <img
@@ -188,6 +185,9 @@ const TechnologySection = () => {
                         />
                       </div>
                     )}
+                    <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-white/80 md:mx-0">
+                      {item.desc}
+                    </p>
                   </div>
                 </div>
               </div>
