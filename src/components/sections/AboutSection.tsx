@@ -132,7 +132,7 @@ const AboutSection = () => {
         </div>
 
         <div className="mt-16 overflow-hidden rounded-3xl border border-border/60 bg-card shadow-xl">
-          <div className="border-b border-border/60 bg-foreground px-6 py-8 text-center md:px-10">
+          <div className="border-b border-border/60 bg-black px-6 py-8 text-center md:px-10">
             <p className="text-sm font-semibold uppercase tracking-[0.35em] text-secondary">
               Trusted Materials
             </p>
