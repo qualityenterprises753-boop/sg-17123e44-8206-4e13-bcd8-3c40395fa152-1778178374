@@ -145,11 +145,11 @@ const AboutSection = () => {
             </p>
           </div>
 
-          <div className="aspect-[8/5] bg-card">
+          <div className="bg-black p-4 md:p-8">
             <img
               src="/about-brands-showcase.png"
               alt="Trusted brands and materials used by Quality Enterprises"
-              className="h-full w-full object-cover object-bottom"
+              className="h-auto w-full rounded-xl object-contain"
               loading="lazy"
             />
           </div>
