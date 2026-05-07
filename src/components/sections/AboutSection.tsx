@@ -132,12 +132,27 @@ const AboutSection = () => {
         </div>
 
         <div className="mt-16 overflow-hidden rounded-3xl border border-border/60 bg-card shadow-xl">
-          <img
-            src="/about-brands-showcase.png"
-            alt="Quality Enterprises project showcase"
-            className="w-full h-auto object-cover"
-            loading="lazy"
-          />
+          <div className="border-b border-border/60 bg-foreground px-6 py-8 text-center md:px-10">
+            <p className="text-sm font-semibold uppercase tracking-[0.35em] text-secondary">
+              Trusted Materials
+            </p>
+            <h3 className="mt-3 font-display text-3xl font-bold text-white md:text-4xl">
+              Some of the <span className="text-primary">Brands We Use</span>
+            </h3>
+            <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-white/80 md:text-lg">
+              We use trusted, high-quality brands and materials to ensure strength,
+              durability, and a flawless finish in every project we deliver.
+            </p>
+          </div>
+
+          <div className="aspect-[8/5] bg-card">
+            <img
+              src="/about-brands-showcase.png"
+              alt="Trusted brands and materials used by Quality Enterprises"
+              className="h-full w-full object-cover object-bottom"
+              loading="lazy"
+            />
+          </div>
         </div>
       </div>
     </section>
