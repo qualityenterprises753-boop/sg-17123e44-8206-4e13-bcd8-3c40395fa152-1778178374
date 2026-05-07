@@ -77,7 +77,7 @@ const HeroSection = () => {
           <div className="mt-8 rounded-2xl overflow-hidden border border-border">
             <img 
               src="/experience-showcase.png" 
-              alt="Quality Prefab Home Interior - Premium Craftsmanship"
+              alt="Quality Prefab Home - 10+ Years of Excellence"
               className="w-full h-auto"
             />
           </div>
