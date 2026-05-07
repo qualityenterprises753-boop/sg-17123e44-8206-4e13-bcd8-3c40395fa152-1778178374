@@ -67,8 +67,9 @@ const processSteps = [
   {
     step: "02",
     title: "Framing Process",
-    desc: "Precision framing of walls, floors, and roofs in a controlled factory environment using high-quality materials and advanced systems.",
+    desc: "We use high-quality Apollo pipes and strong steel sections for the framing of these prefab homes. Different pipe sizes are used according to the structural requirements, including 2\"×2\" square pipes, 4\"×2\" pipes, 3\"×1.5\" pipes, 4\"×4\" pipes, and other durable steel sections. After the main frame is fabricated, precise openings are created for electrical wiring and plumbing fittings to ensure a clean and efficient installation process. The entire structure is then treated with primer and premium protective paint to enhance durability, strength, and resistance against rust and weather conditions. Once all these processes are completed, the framing structure is fully prepared for the next stage of construction.",
     icon: Frame,
+    image: "/prefab-structure-framing-process.png",
   },
   {
     step: "03",
@@ -185,7 +186,7 @@ const TechnologySection = () => {
                         />
                       </div>
                     )}
-                    <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-white/80 md:mx-0">
+                    <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-white/80 md:mx-0 md:text-[15px]">
                       {item.desc}
                     </p>
                   </div>

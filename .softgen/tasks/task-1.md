@@ -13,7 +13,7 @@ position: 1
 ---
 
 ## Notes
-Update the construction process area in the homepage technology section. Change the heading to "Our 4-Step Construction Process", rename the process steps based on the user's wording, and add relevant icons for framing, wall framing, and roofing. The roofing icon should use an orange accent. Match the supporting intro line, step descriptions, and section styling to the user's provided reference image with a dark background and orange accents. Extend the Design step with the user's longer prefab structure design paragraph and add the uploaded supporting image.
+Update the construction process area in the homepage technology section. Change the heading to "Our 4-Step Construction Process", rename the process steps based on the user's wording, and add relevant icons for framing, wall framing, and roofing. The roofing icon should use an orange accent. Match the supporting intro line, step descriptions, and section styling to the user's provided reference image with a dark background and orange accents. Extend the Design step with the user's longer prefab structure design paragraph and add the uploaded supporting image. Add the uploaded framing image to the Framing Process step and replace the short framing description with the user's longer fabrication paragraph in a compact layout.
 
 ## Checklist
 - [x] Change the process heading to "Our 4-Step Construction Process"
@@ -30,6 +30,8 @@ Update the construction process area in the homepage technology section. Change 
 - [x] Update the construction process section to use a dark background with orange accent styling
 - [x] Replace the short Design step sentence with the longer prefab structure design paragraph
 - [x] Add the uploaded image inside the Design step content area
+- [x] Add the uploaded image inside the Framing Process content area
+- [x] Replace the short Framing Process sentence with the longer fabrication paragraph in compact spacing
 
 ## Acceptance
 The technology section shows the heading "Our 4-Step Construction Process".
@@ -37,3 +39,4 @@ The second, third, and fourth steps read Framing Process, Wall Process, and Roof
 The roofing step uses an orange roof icon.
 The process intro line, step descriptions, and dark/orange styling match the user's provided reference content.
 The Design step shows the uploaded image and the user's longer prefab structure design paragraph.
+The Framing Process step shows the uploaded image with the user's longer framing paragraph beneath it in a compact layout.
