@@ -1,0 +1,133 @@
+import { CheckCircle2, Building, Leaf, Shield } from "lucide-react";
+import prefabHomeExterior2 from "@/assets/prefab-home-exterior-2.png";
+
+const AboutSection = () => {
+  const features = [
+    {
+      icon: Building,
+      title: "Premium Quality",
+      description: "High-quality materials and craftsmanship in every project",
+    },
+    {
+      icon: Leaf,
+      title: "Eco-Friendly",
+      description: "Sustainable building practices for a greener future",
+    },
+    {
+      icon: Shield,
+      title: "Durability",
+      description: "Built to last with weather-resistant materials",
+    },
+  ];
+
+  const checkpoints = [
+    "Suitable in zero maintenance construction",
+    "Stylish, contemporary & innovative design",
+    "Outstanding insulation for year-round thermal comfort",
+    "50+ year economic lifespan",
+    "5 year warranty (Structure & Leakage due to rains)",
+    "Moveable/transportable structures",
+    "Fully recyclable at the end of its lifetime",
+  ];
+
+  const hashtags = [
+    "#modularhomes",
+    "#prefabhomes",
+    "#tinsheds",
+    "#dreamhomes",
+    "#ceiling",
+    "#wallpaneling",
+    "#banquet halls",
+    "#industrial buildings",
+    "#prefab-villas",
+    "#huts",
+    "#construction homes",
+    "#handicraft items",
+  ];
+
+  return (
+    <section id="about" className="pt-0 pb-20 bg-muted/30">
+      <div className="container mx-auto px-4">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          {/* Image */}
+          <div className="relative">
+            <div className="relative rounded-3xl overflow-hidden shadow-xl">
+              <img
+                src={prefabHomeExterior2}
+                alt="Prefabricated home exterior by Quality Enterprises"
+                className="w-full h-auto object-contain"
+                loading="lazy"
+              />
+            </div>
+            
+            {/* Experience badge */}
+            <div className="absolute -bottom-8 -right-8 bg-secondary text-secondary-foreground p-6 rounded-2xl shadow-xl">
+              <p className="text-4xl font-display font-bold">10+</p>
+              <p className="text-sm">Years of Excellence</p>
+            </div>
+          </div>
+
+          {/* Content */}
+          <div className="space-y-8">
+            <div>
+              <p className="text-secondary font-semibold mb-2">About Us</p>
+              <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">
+                <span className="text-primary">Quality and Value</span> ~ For the Long Term
+              </h2>
+              <p className="text-muted-foreground text-lg leading-relaxed">
+                Welcome to QUALITY ENTERPRISES where we manufacture high-quality prefab homes, construction homes & handcrafted items for over 10 years. Everyone should have the opportunity to own a beautiful home, no matter where they live. That's why we have developed a range of prefab homes that can be easily assembled on any foundation, making it possible to have the home of your dreams in any location.
+              </p>
+            </div>
+
+            {/* Features grid */}
+            <div className="grid sm:grid-cols-3 gap-6">
+              {features.map((feature) => (
+                <div key={feature.title} className="text-center p-4">
+                  <div className="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-3">
+                    <feature.icon className="w-7 h-7 text-primary" />
+                  </div>
+                  <h3 className="font-semibold text-foreground mb-1">{feature.title}</h3>
+                  <p className="text-sm text-muted-foreground">{feature.description}</p>
+                </div>
+              ))}
+            </div>
+
+            {/* Checkpoints */}
+            <div className="space-y-5">
+              <div className="grid sm:grid-cols-2 gap-3">
+                {checkpoints.map((point) => (
+                  <div key={point} className="flex items-center gap-2">
+                    <CheckCircle2 className="w-5 h-5 text-secondary flex-shrink-0" />
+                    <span className="text-foreground/80">{point}</span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="rounded-2xl border bg-gradient-to-br from-card via-muted to-background p-5">
+                <p className="text-foreground/90 leading-relaxed">
+                  Our prefab homes are built with high-quality materials. Our prefab homes are rust-proof, fire-proof, weather-proof, water-proof, and use a high quality of insulation. Our homes last up to 50 years.
+                </p>
+                <p className="mt-4 text-foreground/90 leading-relaxed">
+                  Thank you for considering QUALITY ENTERPRISES for your prefab home & cottage needs. We look forward to working with you to create the home of your dreams.
+                </p>
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                {hashtags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-full border bg-muted/40 px-3 py-1 text-sm text-foreground/80"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default AboutSection;

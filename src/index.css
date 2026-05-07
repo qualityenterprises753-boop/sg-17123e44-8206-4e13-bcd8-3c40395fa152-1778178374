@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 3%;
+    --foreground: 35 25% 90%;
+
+    --card: 0 0% 6%;
+    --card-foreground: 35 25% 90%;
+
+    --popover: 0 0% 5%;
+    --popover-foreground: 35 25% 90%;
+
+    --primary: 38 95% 50%;
+    --primary-foreground: 0 0% 3%;
+
+    --secondary: 25 90% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 10%;
+    --muted-foreground: 35 15% 55%;
+
+    --accent: 25 100% 50%;
+    --accent-foreground: 0 0% 3%;
+
+    --destructive: 0 80% 45%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 12%;
+    --input: 0 0% 12%;
+    --ring: 38 95% 50%;
+
+    --radius: 0.75rem;
+
+    --wood: 38 95% 50%;
+    --wood-light: 38 70% 65%;
+    --wood-dark: 20 80% 20%;
+    --forest: 25 90% 50%;
+    --forest-light: 30 85% 55%;
+    --cream: 38 55% 92%;
+    --warm-white: 0 0% 5%;
+
+    /* 3D hero panel (neumorphic) */
+    --hero-panel: 28 85% 16%;
+    --hero-panel-highlight: 34 95% 26%;
+  }
+
+  .dark {
+    --background: 0 0% 2%;
+    --foreground: 35 25% 92%;
+
+    --card: 0 0% 4%;
+    --card-foreground: 35 25% 92%;
+
+    --popover: 0 0% 4%;
+    --popover-foreground: 35 25% 92%;
+
+    --primary: 38 100% 52%;
+    --primary-foreground: 0 0% 2%;
+
+    --secondary: 25 95% 52%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 8%;
+    --muted-foreground: 35 12% 58%;
+
+    --accent: 25 100% 52%;
+    --accent-foreground: 0 0% 2%;
+
+    --destructive: 0 75% 40%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 10%;
+    --input: 0 0% 10%;
+    --ring: 38 100% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-sans {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent;
+  }
+
+  .bg-gradient-warm {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--wood-dark)) 100%);
+  }
+
+  .bg-gradient-hero {
+    background: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--cream)) 100%);
+  }
+
+  .bg-gradient-glow {
+    background: radial-gradient(ellipse at center, hsl(var(--primary) / 0.15) 0%, transparent 70%);
+  }
+
+  .hero-panel-3d {
+    background: linear-gradient(
+      145deg,
+      hsl(var(--hero-panel-highlight)) 0%,
+      hsl(var(--hero-panel)) 55%,
+      hsl(var(--hero-panel)) 100%
+    );
+    box-shadow:
+      inset 0 1px 0 hsl(var(--hero-panel-highlight) / 0.8),
+      inset 0 -18px 30px -30px hsl(0 0% 0% / 0.8),
+      0 28px 60px -30px hsl(0 0% 0% / 0.95),
+      0 18px 35px -28px hsl(var(--primary) / 0.45);
+  }
+}
