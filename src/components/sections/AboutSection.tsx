@@ -130,6 +130,15 @@ const AboutSection = () => {
             </div>
           </div>
         </div>
+
+        <div className="mt-16 overflow-hidden rounded-3xl border border-border/60 bg-card shadow-xl">
+          <img
+            src="/about-brands-showcase.png"
+            alt="Quality Enterprises project showcase"
+            className="w-full h-auto object-cover"
+            loading="lazy"
+          />
+        </div>
       </div>
     </section>
   );
