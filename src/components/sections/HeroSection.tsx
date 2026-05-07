@@ -58,18 +58,18 @@ const HeroSection = () => {
 
 
           {/* Stats Grid */}
-          <div className="grid grid-cols-3 gap-3 md:gap-6 max-w-2xl mx-auto">
-            <div className="text-center">
-              <p className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary">200+</p>
-              <p className="text-xs md:text-sm text-muted-foreground mt-1">Homes Built</p>
+          <div className="grid grid-cols-3 gap-6 md:gap-12 max-w-3xl mx-auto">
+            <div className="text-center space-y-2">
+              <p className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary">200+</p>
+              <p className="text-sm md:text-base text-muted-foreground">Homes Built</p>
             </div>
-            <div className="text-center">
-              <p className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary">1000+</p>
-              <p className="text-xs md:text-sm text-muted-foreground mt-1">Happy Clients</p>
+            <div className="text-center space-y-2">
+              <p className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary">1000+</p>
+              <p className="text-sm md:text-base text-muted-foreground">Happy Clients</p>
             </div>
-            <div className="text-center">
-              <p className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary">10+</p>
-              <p className="text-xs md:text-sm text-muted-foreground mt-1">Years of Excellence</p>
+            <div className="text-center space-y-2">
+              <p className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-primary">10+</p>
+              <p className="text-sm md:text-base text-muted-foreground">Years of Excellence</p>
             </div>
           </div>
           </div>
