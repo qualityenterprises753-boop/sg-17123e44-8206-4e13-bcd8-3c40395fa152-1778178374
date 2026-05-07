@@ -1,5 +1,4 @@
 import { Phone, MessageCircle, Mail, Instagram, Sparkles } from "lucide-react";
-import heroBg from "@/assets/hero-bg.png";
 
 const HeroSection = () => {
   return (
@@ -7,7 +6,7 @@ const HeroSection = () => {
       {/* Hero Image - Full Width */}
       <div className="relative w-full">
         <img 
-          src={heroBg}
+          src="/hero-home.png"
           alt="Quality Enterprises Prefab Home"
           className="w-full h-auto"
         />
