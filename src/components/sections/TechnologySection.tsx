@@ -81,8 +81,9 @@ const processSteps = [
   {
     step: "04",
     title: "Roofing Process",
-    desc: "Precision roofing system installation ensuring weather protection, durability, and a perfect finish.",
+    desc: "We design and build three types of roofing systems to match different architectural styles, weather conditions, and customer preferences. Our roofs are engineered for superior strength, long-lasting durability, weather resistance, and an elegant finish. Flat Roof System: In flat roof construction, we first install high-quality galvanized decking sheets over the roof structure. Steel reinforcement bars are then placed carefully to increase the structural strength and load-bearing capacity of the roof. After this, a strong 4-inch RCC concrete layer is cast to provide maximum durability, stability, and long-lasting performance. Once all these processes are completed, the flat roof system is fully prepared and ready for use. Sloped Shingle Roof System: For sloped roofs, cement fiber boards are first fixed to the roof frame, followed by the application of a waterproof membrane for complete weather protection. After this, premium roofing shingles are installed across the roof surface, giving the home a modern, stylish, and luxurious appearance while also improving durability and insulation. The sloped shingle roof is then fully completed and ready. Metal & Stone-Coated Roof System: This roofing style is also designed with a sloped structure, where we use high-quality color-coated metal roofing sheets and premium stone-coated roof tiles. These roofing materials are lightweight, weather-resistant, low-maintenance, and highly durable. They not only provide excellent long-term performance but also give the building a modern, elegant, and premium architectural look.",
     icon: House,
+    image: "/prefab-roofing-process.png",
   },
 ];
 
