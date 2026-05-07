@@ -27,16 +27,12 @@ const HeroSection = () => {
 
           {/* Main Headline */}
           <div className="text-center mb-8 space-y-3">
-            <h1 className="font-display text-3xl md:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
+            <h1 className="font-display text-2xl md:text-4xl lg:text-5xl font-bold leading-tight tracking-wide">
               <span className="bg-gradient-to-r from-primary via-orange-400 to-primary bg-clip-text text-transparent drop-shadow-lg">
-                QUALITY ENTERPRISES
-              </span>
+                LUXURY MODULAR
+              </span>{" "}
+              <span className="text-foreground/80 font-light">PREFAB HOMES</span>
             </h1>
-            <h2 className="font-display text-2xl md:text-4xl lg:text-5xl font-semibold leading-tight tracking-wide">
-              <span className="bg-gradient-to-r from-primary via-orange-400 to-primary bg-clip-text text-transparent drop-shadow-lg">
-                PREFAB HOMES
-              </span>
-            </h2>
             <h2 className="font-display text-2xl md:text-4xl lg:text-5xl font-bold leading-tight tracking-wide">
               <span className="bg-gradient-to-r from-primary via-orange-400 to-primary bg-clip-text text-transparent drop-shadow-lg">
                 METAL
