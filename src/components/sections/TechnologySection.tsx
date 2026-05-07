@@ -5,7 +5,7 @@ const TechnologySection = () => {
     {
       icon: Shield,
       title: "Steel Frame Construction",
-      description: "High-strength galvanized steel frames provide superior structural integrity and resistance to earthquakes, termites, and fire."
+      description: "High-strength MS pipe frames provide superior structural strength and excellent resistance to earthquakes, termites, rust, and fire."
     },
     {
       icon: Thermometer,
