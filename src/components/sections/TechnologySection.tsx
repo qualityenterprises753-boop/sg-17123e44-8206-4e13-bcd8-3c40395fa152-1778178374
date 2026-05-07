@@ -5,7 +5,8 @@ const TechnologySection = () => {
     {
       icon: Shield,
       title: "Steel Frame Construction",
-      description: "High-strength MS pipe frames provide superior structural strength and excellent resistance to earthquakes, termites, rust, and fire."
+      description: "High-strength MS pipe frames provide superior structural strength and excellent resistance to earthquakes, termites, rust, and fire.",
+      image: "/steel-frame-construction.png"
     },
     {
       icon: Thermometer,
@@ -55,6 +56,16 @@ const TechnologySection = () => {
               key={index}
               className="bg-card p-8 rounded-2xl border border-border hover:border-primary/50 transition-all duration-300 group"
             >
+              {tech.image && (
+                <div className="mb-6 overflow-hidden rounded-xl border border-border/60">
+                  <img
+                    src={tech.image}
+                    alt={tech.title}
+                    className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                    loading="lazy"
+                  />
+                </div>
+              )}
               <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
                 <tech.icon className="w-7 h-7 text-primary" />
               </div>
