@@ -67,9 +67,19 @@ const HeroSection = () => {
               <p className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary">1000+</p>
               <p className="text-xs md:text-sm text-muted-foreground mt-1">Happy Clients</p>
             </div>
-            <div className="text-center">
-              <p className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary">10+</p>
-              <p className="text-xs md:text-sm text-muted-foreground mt-1">Years Experience</p>
+            <div className="text-center relative group">
+              <div className="relative z-10">
+                <p className="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-primary">10+</p>
+                <p className="text-xs md:text-sm text-muted-foreground mt-1">Years Experience</p>
+              </div>
+              <div className="absolute inset-0 rounded-lg overflow-hidden opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <img 
+                  src="/experience-interior.png" 
+                  alt="Quality Craftsmanship - 10+ Years Experience"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+              </div>
             </div>
           </div>
           </div>
