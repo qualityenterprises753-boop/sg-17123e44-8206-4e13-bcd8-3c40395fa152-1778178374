@@ -11,7 +11,8 @@ const TechnologySection = () => {
     {
       icon: Thermometer,
       title: "Thermal Insulation",
-      description: "Advanced insulation materials maintain comfortable indoor temperatures, reducing energy costs by up to 40%."
+      description: "Advanced insulation materials maintain comfortable indoor temperatures, reducing energy costs by up to 40%.",
+      image: "/thermal-insulation.png"
     },
     {
       icon: Leaf,
